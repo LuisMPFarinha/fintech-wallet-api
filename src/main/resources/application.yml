@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: fintech-wallet-api
+  datasource:
+    url: jdbc:postgresql://localhost:5436/fintech_wallet
+    username: fintech
+    password: fintech
+  flyway:
+    enabled: true
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+logging:
+  level:
+    org.hibernate.SQL: warn
